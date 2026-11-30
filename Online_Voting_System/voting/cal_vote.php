@@ -6,10 +6,12 @@
     if($_SESSION['userLogin']!=1)
     {
         header("location:index.php");
+        exit;
     }
     elseif($_SESSION['status']=="voted")
     {
         header("location:voted.php");
+        exit;
     }
 
     include "includes/all-select-data.php";
